@@ -1,7 +1,7 @@
 /* ROTA 160 · Richard
    Troque CHECKOUT_URL pelo link do seu checkout (Kiwify, Hotmart, Cakto, Perfect Pay...).
    Enquanto estiver vazio, os botões levam até a seção da oferta. */
-const CHECKOUT_URL = '';
+const CHECKOUT_URL = 'https://pay.cakto.com.br/5rzu5m8_1498225';
 
 (() => {
   const $ = (s, r = document) => r.querySelector(s);
