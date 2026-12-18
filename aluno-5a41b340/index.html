@@ -32,7 +32,7 @@
 .lesson .st{font:600 11.5px/1 "JetBrains Mono",monospace;letter-spacing:.1em;text-transform:uppercase;padding:9px 12px;border-radius:999px;color:var(--ink-2);background:rgba(255,255,255,.06);box-shadow:inset 0 0 0 1px rgba(255,255,255,.12);white-space:nowrap}
 .lesson .st--on{color:#111;background:var(--amber);box-shadow:none}
 .video{grid-column:1/-1;aspect-ratio:16/9;border-radius:16px;overflow:hidden;background:#000}
-.video iframe{width:100%;height:100%;border:0}
+.video iframe,.video video{width:100%;height:100%;border:0;display:block;background:#000}
 .sub-h{text-align:center;font:400 clamp(30px,4.5vw,48px)/1 Anton,sans-serif;text-transform:uppercase;margin:0 0 26px}
 .tip{max-width:1040px;margin:28px auto 0;padding:20px 24px;border-radius:22px;color:var(--ink-2);font-size:15px}
 .tip strong{color:#fff}
@@ -55,7 +55,7 @@
     <div class="welcome">
       <p class="eyebrow"><span class="rec"></span> Acesso liberado</p>
       <h1>Bem-vindo à <span class="hl">Rota 160.</span></h1>
-      <p>Aqui está tudo o que você comprou. Comece baixando a cartilha e assistindo à Aula 1 com uma caneta na mão. Um passo por dia já está ótimo.</p>
+      <p>Aqui está tudo o que você comprou. Comece assistindo à Aula 1 com a cartilha aberta e uma caneta na mão. Um passo por dia já está ótimo.</p>
     </div>
 
     <div class="files">
@@ -82,7 +82,7 @@
     <h2 class="sub-h">As 5 <span class="hl">aulas</span></h2>
     <div class="lessons" id="lessons"></div>
 
-    <div class="tip glass"><strong>Dica:</strong> salve esta página nos favoritos ou na tela inicial do celular para voltar quando quiser. Se o PDF abrir em vez de baixar, toque em compartilhar e escolha "Salvar em Arquivos".</div>
+    <div class="tip glass"><strong>Sobre as aulas:</strong> a narração é feita com voz digital, a partir do roteiro do Richard.<br><strong>Dica:</strong> salve esta página nos favoritos ou na tela inicial do celular para voltar quando quiser. Se o PDF abrir em vez de baixar, toque em compartilhar e escolha "Salvar em Arquivos".</div>
 
     <p class="disclaimer" style="margin:40px auto 0;text-align:center;font-size:13px;color:var(--ink-3)"><strong style="color:var(--ink-2)">Aviso:</strong> material independente, sem vínculo comercial ou representação da Mottu, iFood, Caixa Econômica Federal, Banco do Brasil ou Governo Federal. Não é consultoria financeira e não garante aprovação de crédito. Proibida a revenda ou distribuição.</p>
   </div>
@@ -92,20 +92,24 @@
 /* Para publicar uma aula: cole o link do YouTube (não listado) no campo "video".
    Ex.: video: 'https://www.youtube.com/watch?v=XXXXXXXXXXX' */
 const AULAS = [
-  { t: 'Quanto a moto alugada realmente custa', d: 'Fichas 1 e 2 · 6 a 8 min', video: '' },
-  { t: 'Descubra se você se enquadra', d: 'Requisitos e cadastro no gov.br · 8 a 10 min', video: '' },
-  { t: 'Organize seus documentos', d: 'A pasta do banco e o seu nome · 7 a 9 min', video: '' },
-  { t: 'Entenda o financiamento', d: 'Juros, CET e os roteiros de conversa · 10 a 12 min', video: '' },
-  { t: 'Planeje a troca sem ficar a pé', d: 'A ordem certa e o plano de 30 dias · 6 a 8 min', video: '' },
+  { t: 'Quanto a moto alugada realmente custa', d: 'Fichas 1 e 2', min: '2 min', mp4: 'videos/aula-1.mp4' },
+  { t: 'Descubra se você se enquadra', d: 'Requisitos e cadastro no gov.br', min: '3 min', mp4: 'videos/aula-2.mp4' },
+  { t: 'Organize seus documentos', d: 'A pasta do banco e o seu nome', min: '2 min', mp4: 'videos/aula-3.mp4' },
+  { t: 'Entenda o financiamento', d: 'Juros, CET e os roteiros de conversa', min: '3 min', mp4: 'videos/aula-4.mp4' },
+  { t: 'Planeje a troca sem ficar a pé', d: 'A ordem certa e o plano de 30 dias', min: '2 min', mp4: 'videos/aula-5.mp4' },
 ];
-const ytId = u => (u.match(/(?:v=|youtu\.be\/|embed\/|shorts\/)([\w-]{11})/) || [])[1];
+/* Para trocar por um vídeo do YouTube, adicione video: 'https://youtu.be/XXXXXXXXXXX' na aula. */
+const ytId = u => (u && u.match(/(?:v=|youtu\.be\/|embed\/|shorts\/)([\w-]{11})/) || [])[1];
 document.getElementById('lessons').innerHTML = AULAS.map((a, i) => {
-  const id = a.video && ytId(a.video);
+  const id = ytId(a.video);
+  const player = id
+    ? `<iframe src="https://www.youtube-nocookie.com/embed/${id}" title="Aula ${i + 1}" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>`
+    : `<video controls preload="none" playsinline poster="videos/aula-${i + 1}.jpg" src="${a.mp4}"></video>`;
   return `<article class="lesson glass">
     <span class="lesson__n">${i + 1}</span>
-    <div><h3>${a.t}</h3><p>${a.d}</p></div>
-    <span class="st ${id ? 'st--on' : ''}">${id ? 'Assistir abaixo' : 'Em breve'}</span>
-    ${id ? `<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/${id}" title="Aula ${i + 1}" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>` : ''}
+    <div><h3>${a.t}</h3><p>${a.d} · ${a.min}</p></div>
+    <span class="st st--on">Disponível</span>
+    <div class="video">${player}</div>
   </article>`;
 }).join('');
 </script>
