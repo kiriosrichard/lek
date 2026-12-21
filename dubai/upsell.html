@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>One more thing for your stopover · Abu Dhabi Day-Trip Planner</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root { --plum: #24152E; --plum-2: #33203F; --gold: #C8963E; --gold-2: #E0B266; --sand: #F6EFE3; --ink: #1F2430; --muted: #5B6472; --line: #E4E0D8; --green: #1E7F5C; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-serif; color: var(--ink); line-height: 1.6; font-size: 17px; background: #fff; }
+    img { max-width: 100%; height: auto; display: block; }
+    .wrap { width: min(980px, 100% - 40px); margin: 0 auto; }
+    .narrow { width: min(720px, 100% - 40px); margin: 0 auto; }
+    h1, h2 { font-family: "DM Serif Display", Georgia, serif; font-weight: 400; line-height: 1.12; margin: 0 0 .5em; }
+    h1 { font-size: clamp(2rem, 4.8vw, 3.2rem); }
+    h2 { font-size: clamp(1.6rem, 3.4vw, 2.3rem); }
+    h3 { margin: 0 0 .3em; font-size: 1.1rem; }
+    p { margin: 0 0 1em; }
+    section { padding: 64px 0; }
+
+    .progress { background: #F1ECF4; border-bottom: 1px solid #E3DAE8; font-size: .9rem; }
+    .progress .wrap { display: flex; gap: 10px; align-items: center; justify-content: center; padding: 12px 0; flex-wrap: wrap; }
+    .step { display: inline-flex; align-items: center; gap: 8px; color: var(--muted); }
+    .step b { width: 22px; height: 22px; border-radius: 50%; display: grid; place-items: center; font-size: .75rem; background: #D9CFDF; color: var(--plum); }
+    .step.done b { background: var(--green); color: #fff; }
+    .step.now { color: var(--plum); font-weight: 700; }
+    .step.now b { background: var(--gold); color: var(--plum); }
+    .sep { width: 28px; height: 2px; background: #D9CFDF; }
+
+    .hero { background: radial-gradient(900px 400px at 85% 0%, rgba(200,150,62,.22), transparent 60%), linear-gradient(170deg, var(--plum), var(--plum-2)); color: #fff; text-align: center; }
+    .hero .tag { display: inline-block; border: 1px solid rgba(224,178,102,.6); color: var(--gold-2); border-radius: 999px; padding: 6px 14px; font-size: .82rem; font-weight: 700; letter-spacing: .04em; margin-bottom: 20px; }
+    .hero p { color: #E2DAE8; font-size: 1.15rem; }
+
+    .split { display: grid; grid-template-columns: .8fr 1.2fr; gap: 46px; align-items: center; }
+    .cover { width: 260px; margin: 0 auto; border-radius: 6px; box-shadow: 0 25px 55px rgba(36,21,46,.35); transform: rotate(-2deg); }
+    .list { list-style: none; padding: 0; margin: 0; }
+    .list li { position: relative; padding: 10px 0 10px 32px; border-bottom: 1px solid var(--line); }
+    .list li::before { content: ""; position: absolute; left: 2px; top: 15px; width: 18px; height: 18px; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231E7F5C' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 12.5l5 5L20 6.5'/%3E%3C/svg%3E") no-repeat center / contain; }
+
+    .pages { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+    .pages img { border-radius: 8px; border: 1px solid var(--line); box-shadow: 0 10px 30px rgba(36,21,46,.12); }
+    .pages figure { margin: 0; }
+    .pages figcaption { text-align: center; color: var(--muted); font-size: .9rem; margin-top: 10px; }
+
+    .buy { background: var(--sand); }
+    .buy-box { background: #fff; border-radius: 20px; box-shadow: 0 20px 50px rgba(36,21,46,.15); padding: 40px; text-align: center; }
+    .price { font-family: "DM Serif Display", serif; font-size: 3.2rem; line-height: 1; color: var(--plum); margin: 10px 0 6px; }
+    .muted { color: var(--muted); }
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; background: var(--gold); color: var(--plum); font-weight: 800; text-decoration: none; padding: 18px 32px; border-radius: 999px; font-size: 1.08rem; box-shadow: 0 8px 20px rgba(200,150,62,.35); }
+    .btn:hover { background: var(--gold-2); }
+    .btn:focus-visible { outline: 3px solid var(--plum); outline-offset: 3px; }
+    .arrow { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+    .hotmart-widget { margin: 22px auto 10px; max-width: 420px; }
+    .decline { display: inline-block; margin-top: 18px; color: var(--muted); font-size: .95rem; }
+    .fine { font-size: .85rem; color: var(--muted); margin-top: 16px; }
+
+    footer { background: #170D1D; color: #A79DAE; font-size: .85rem; padding: 34px 0; }
+
+    @media (max-width: 800px) {
+      .split { grid-template-columns: 1fr; gap: 30px; }
+      .pages { grid-template-columns: 1fr; max-width: 380px; margin: 0 auto; }
+      .buy-box { padding: 30px 20px; }
+      .btn { width: 100%; }
+      .sep { display: none; }
+    }
+  </style>
+</head>
+<body>
+
+<!--
+  =====================================================================
+  UPSELL PAGE (shown right after the main purchase).
+  1. Paste Hotmart's one-click upsell code where it says HOTMART WIDGET below.
+  2. If you don't use the one-click widget, the gold button goes to
+     [LINK_CHECKOUT_UPSELL] (a normal checkout link for the Abu Dhabi product).
+  3. The "No thanks" link goes to [LINK_RECUSAR_UPSELL] (your thank-you page
+     or the Hotmart purchase confirmation page).
+  Price shown: US$17.
+  =====================================================================
+-->
+
+<div class="progress" aria-label="Order progress">
+  <div class="wrap">
+    <span class="step done"><b>1</b>Order confirmed</span><span class="sep"></span>
+    <span class="step now"><b>2</b>One-time offer</span><span class="sep"></span>
+    <span class="step"><b>3</b>Access by email</span>
+  </div>
+</div>
+
+<section class="hero">
+  <div class="narrow">
+    <span class="tag">Your Playbook is on its way to your inbox</span>
+    <h1>Got 48 hours or more? Don't miss the UAE's most beautiful building.</h1>
+    <p>The Sheikh Zayed Grand Mosque and the Louvre Abu Dhabi are about an hour from Dubai by the new train. This planner turns them into a smooth day trip, with the timings, tickets, dress code and the last train back already worked out.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap split">
+    <img class="cover" src="assets/cover-abu-dhabi.jpg" alt="Cover of the Abu Dhabi Day-Trip Planner">
+    <div>
+      <h2>Abu Dhabi Day-Trip Planner</h2>
+      <p class="muted">A 12-page add-on to your Playbook, in the same format, checked in December 2026.</p>
+      <ul class="list">
+        <li><strong>Train, bus or car:</strong> how each option works from Dubai, with journey times, fares and which one suits you</li>
+        <li><strong>Sheikh Zayed Grand Mosque:</strong> the new online booking, the AED 10 visitor fee, Friday hours and the dress code that's strictly applied</li>
+        <li><strong>Louvre Abu Dhabi</strong> and the new Saadiyat museums, including the Guggenheim (opened December 2026)</li>
+        <li><strong>Three ready-made itineraries:</strong> the classic day by train, a slower day by car, and a family day on Yas Island</li>
+        <li><strong>Costs, timing rules and a checklist,</strong> so the trip never puts your flight at risk</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap pages">
+    <figure><img src="assets/preview-mosque.jpg" alt="Page about visiting the Sheikh Zayed Grand Mosque" loading="lazy" width="758" height="1075"><figcaption>Grand Mosque: hours, tickets and dress code</figcaption></figure>
+    <figure><img src="assets/preview-abu-itinerary.jpg" alt="Page with an hour-by-hour Abu Dhabi day-trip itinerary" loading="lazy" width="758" height="1075"><figcaption>Hour-by-hour itineraries</figcaption></figure>
+  </div>
+</section>
+
+<section class="buy">
+  <div class="narrow">
+    <div class="buy-box">
+      <h2>Add it to your order</h2>
+      <p class="muted">Only on this page, as an add-on to your Playbook.</p>
+      <div class="price">US$17</div>
+      <p class="muted">One payment · Instant access with your Playbook · 7-day guarantee</p>
+
+      <div class="hotmart-widget">
+        <!-- ===== HOTMART WIDGET: paste the one-click upsell code from Hotmart here ===== -->
+        <!-- Fallback button (remove it if the Hotmart widget shows its own button): -->
+        <a class="btn" href="[LINK_CHECKOUT_UPSELL]">Yes, add the Abu Dhabi Planner <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+
+      <a class="decline" href="[LINK_RECUSAR_UPSELL]">No thanks, I'll only be in Dubai</a>
+      <p class="fine">Not affiliated with the Sheikh Zayed Grand Mosque Centre, Louvre Abu Dhabi or Etihad Rail. Prices and timetables change; always check official sources before you go.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">Payments are processed securely by Hotmart. © 2026 Dubai Layover Playbook. Support: [EMAIL_SUPORTE]</div>
+</footer>
+
+</body>
+</html>

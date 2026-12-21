@@ -1,0 +1,615 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dubai Layover Playbook: see Dubai between flights without risking your connection</title>
+  <meta name="description" content="A step-by-step PDF playbook for travellers passing through Dubai. Check if you can leave the airport, get a ready-made plan for 6 to 96 hours, and know exactly when to head back.">
+  <meta property="og:title" content="Dubai Layover Playbook">
+  <meta property="og:description" content="Turn your Dubai layover into the best part of your trip, without risking your connection.">
+  <meta property="og:type" content="product">
+  <meta property="og:url" content="https://kiriosrichard.github.io/lek/dubai/">
+  <meta property="og:image" content="https://kiriosrichard.github.io/lek/dubai/assets/cover-playbook-square.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --navy: #0E1B2C; --navy-2: #172A42; --gold: #C8963E; --gold-2: #E0B266;
+      --sand: #F6EFE3; --sand-2: #EFE4D1; --ink: #1F2430; --muted: #5B6472; --line: #E4E0D8;
+      --terracotta: #C65D3B; --green: #1E7F5C; --radius: 14px;
+      --shadow: 0 10px 30px rgba(14, 27, 44, .12);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-serif; color: var(--ink); background: #fff; line-height: 1.6; font-size: 17px; }
+    img { max-width: 100%; height: auto; display: block; }
+    a { color: inherit; }
+    .wrap { width: min(1120px, 100% - 40px); margin: 0 auto; }
+    .narrow { width: min(760px, 100% - 40px); margin: 0 auto; }
+    h1, h2, h3 { line-height: 1.15; margin: 0 0 .5em; }
+    h1, h2 { font-family: "DM Serif Display", Georgia, serif; font-weight: 400; letter-spacing: -.01em; }
+    h1 { font-size: clamp(2.3rem, 5.4vw, 3.9rem); }
+    h2 { font-size: clamp(1.9rem, 3.8vw, 2.8rem); }
+    h3 { font-size: 1.15rem; }
+    p { margin: 0 0 1em; }
+    .eyebrow { display: inline-block; font-size: .78rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--gold); margin-bottom: 14px; }
+    .center { text-align: center; }
+    .muted { color: var(--muted); }
+    section { padding: 84px 0; }
+
+    /* buttons */
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; background: var(--gold); color: var(--navy); font-weight: 800; text-decoration: none; padding: 18px 30px; border-radius: 999px; font-size: 1.06rem; box-shadow: 0 8px 20px rgba(200,150,62,.35); transition: transform .15s ease, box-shadow .15s ease, background .15s; border: 0; cursor: pointer; }
+    .btn:hover { transform: translateY(-2px); background: var(--gold-2); box-shadow: 0 12px 26px rgba(200,150,62,.45); }
+    .btn:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+    .btn-sm { padding: 10px 18px; font-size: .92rem; box-shadow: none; }
+    .btn-block { width: 100%; }
+    .cta-note { font-size: .88rem; color: var(--muted); margin-top: 12px; display: flex; flex-wrap: wrap; gap: 6px 16px; }
+    .cta-note span::before { content: ""; display: inline-block; width: 14px; height: 14px; margin-right: 6px; vertical-align: -2px; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231E7F5C' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 12.5l5 5L20 6.5'/%3E%3C/svg%3E") no-repeat center / contain; }
+    .on-dark .cta-note { color: #C9D1DD; }
+    .on-dark .cta-note span::before { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23E0B266' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 12.5l5 5L20 6.5'/%3E%3C/svg%3E"); }
+    .offer-box .cta-note { color: var(--muted); }
+    .offer-box .cta-note span::before { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231E7F5C' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 12.5l5 5L20 6.5'/%3E%3C/svg%3E"); }
+    .arrow { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; flex: 0 0 auto; }
+
+    /* top bar */
+    .topbar { position: sticky; top: 0; z-index: 50; background: rgba(14,27,44,.96); backdrop-filter: blur(6px); color: #fff; }
+    .topbar .wrap { display: flex; align-items: center; justify-content: space-between; height: 62px; }
+    .brand { font-family: "DM Serif Display", serif; font-size: 1.25rem; text-decoration: none; }
+    .brand b { color: var(--gold-2); font-weight: 400; }
+
+    /* hero */
+    .hero { background: radial-gradient(1200px 500px at 85% 10%, rgba(200,150,62,.22), transparent 60%), linear-gradient(170deg, var(--navy), var(--navy-2)); color: #fff; padding: 70px 0 90px; overflow: hidden; }
+    .hero-grid { display: grid; grid-template-columns: 1.08fr .92fr; gap: 50px; align-items: center; }
+    .hero .badge { display: inline-flex; gap: 8px; align-items: center; border: 1px solid rgba(224,178,102,.6); color: var(--gold-2); border-radius: 999px; padding: 6px 14px; font-size: .82rem; font-weight: 600; margin-bottom: 22px; }
+    .hero h1 em { font-style: italic; color: var(--gold-2); }
+    .hero .lead { font-size: 1.18rem; color: #D7DDE6; max-width: 560px; margin-bottom: 30px; }
+    .stack { position: relative; height: 470px; }
+    .stack img { position: absolute; border-radius: 6px; box-shadow: 0 25px 60px rgba(0,0,0,.45); }
+    .stack .main { width: 300px; left: 50%; top: 10px; transform: translateX(-50%) rotate(-2deg); z-index: 3; }
+    .stack .b1 { width: 150px; left: 2%; bottom: 10px; transform: rotate(-8deg); z-index: 4; }
+    .stack .b2 { width: 190px; right: 0; bottom: 0; transform: rotate(7deg); z-index: 2; }
+    .chips { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 34px; }
+    .chip { background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.14); border-radius: 999px; padding: 6px 14px; font-size: .85rem; color: #E6EAF0; }
+
+    /* problem */
+    .problem { background: var(--sand); }
+    .questions { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; margin: 34px 0; }
+    .q { background: #fff; border-radius: var(--radius); padding: 18px 20px 18px 54px; position: relative; box-shadow: 0 2px 0 var(--sand-2); font-weight: 600; }
+    .q::before { content: "?"; position: absolute; left: 18px; top: 16px; width: 26px; height: 26px; border-radius: 50%; background: var(--navy); color: var(--gold-2); font-weight: 800; display: grid; place-items: center; font-size: .9rem; }
+    .problem .punch { font-size: 1.2rem; font-weight: 600; color: var(--navy); }
+
+    /* calculator */
+    .calc { background: var(--navy); color: #fff; border-radius: 22px; padding: 46px; box-shadow: var(--shadow); display: grid; grid-template-columns: 1fr 1fr; gap: 46px; align-items: center; }
+    .calc h2 { color: #fff; }
+    .calc p { color: #C9D1DD; }
+    .field { margin: 24px 0; }
+    .field label { display: block; font-weight: 600; margin-bottom: 10px; color: #fff; }
+    .range-row { display: flex; align-items: center; gap: 16px; }
+    input[type=range] { flex: 1; accent-color: var(--gold); height: 28px; }
+    .hours-out { min-width: 86px; text-align: right; font-weight: 800; font-size: 1.3rem; color: var(--gold-2); }
+    .seg { display: flex; gap: 10px; flex-wrap: wrap; }
+    .seg input { position: absolute; opacity: 0; pointer-events: none; }
+    .seg label { margin: 0; padding: 10px 16px; border-radius: 999px; border: 1px solid rgba(255,255,255,.25); cursor: pointer; font-weight: 500; font-size: .95rem; }
+    .seg input:checked + label { background: var(--gold); color: var(--navy); border-color: var(--gold); font-weight: 700; }
+    .seg input:focus-visible + label { outline: 3px solid #fff; outline-offset: 2px; }
+    .result { background: #fff; color: var(--ink); border-radius: 18px; padding: 30px; }
+    .result .big { font-family: "DM Serif Display", serif; font-size: 3rem; line-height: 1; color: var(--navy); }
+    .result .plan { display: inline-block; margin: 14px 0 8px; background: var(--sand); color: var(--navy); font-weight: 700; border-radius: 8px; padding: 6px 12px; font-size: .95rem; }
+    .result .math { font-size: .88rem; color: var(--muted); border-top: 1px dashed var(--line); padding-top: 14px; margin-top: 16px; }
+    .result p { color: var(--ink); }
+
+    /* inside */
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+    .card { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 26px; }
+    .card .num { width: 38px; height: 38px; border-radius: 10px; background: var(--navy); color: var(--gold-2); font-weight: 800; display: grid; place-items: center; margin-bottom: 16px; }
+    .card p { color: var(--muted); margin: 0; font-size: .97rem; }
+
+    /* windows */
+    .windows { background: var(--sand); }
+    .win-list { display: grid; grid-template-columns: repeat(5, 1fr); gap: 14px; margin-top: 34px; }
+    .win { background: #fff; border-radius: var(--radius); padding: 22px 18px; border-top: 4px solid var(--gold); }
+    .win .len { font-weight: 800; color: var(--navy); font-size: 1.05rem; }
+    .win .name { font-size: .8rem; text-transform: uppercase; letter-spacing: .08em; color: var(--gold); font-weight: 700; margin: 2px 0 10px; }
+    .win p { font-size: .92rem; color: var(--muted); margin: 0; }
+
+    /* look inside */
+    .pages { display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px; margin-top: 40px; }
+    .pages figure { margin: 0; }
+    .pages img { border-radius: 8px; box-shadow: var(--shadow); border: 1px solid var(--line); }
+    .pages figcaption { font-size: .9rem; color: var(--muted); margin-top: 12px; text-align: center; }
+
+    /* benefits */
+    .benefits { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px 40px; margin-top: 30px; }
+    .benefit { display: flex; gap: 16px; }
+    .benefit .ico { flex: 0 0 44px; height: 44px; border-radius: 12px; background: var(--sand); display: grid; place-items: center; }
+    .benefit .ico svg { width: 22px; height: 22px; stroke: var(--navy); fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+    .benefit h3 { margin-bottom: 4px; }
+    .benefit p { color: var(--muted); font-size: .97rem; margin: 0; }
+
+    /* fit */
+    .fit { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; margin-top: 30px; }
+    .fit .card h3 { display: flex; gap: 10px; align-items: center; }
+    .fit ul { margin: 12px 0 0; padding-left: 0; list-style: none; }
+    .fit li { padding-left: 28px; position: relative; margin-bottom: 10px; color: var(--ink); }
+    .fit li::before { content: ""; position: absolute; left: 0; top: 5px; width: 16px; height: 16px; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231E7F5C' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 12.5l5 5L20 6.5'/%3E%3C/svg%3E") no-repeat center / contain; }
+    .fit .no li::before { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23C65D3B' stroke-width='3' stroke-linecap='round'%3E%3Cpath d='M6 6l12 12M18 6L6 18'/%3E%3C/svg%3E"); }
+
+    /* add-ons */
+    .addons { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; margin-top: 34px; }
+    .addon { display: grid; grid-template-columns: 110px 1fr; gap: 20px; align-items: center; background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 22px; }
+    .addon img { border-radius: 6px; box-shadow: 0 8px 20px rgba(0,0,0,.18); }
+    .addon-price { font-weight: 800; color: var(--gold); white-space: nowrap; }
+    .addon p { color: var(--muted); font-size: .95rem; margin: 6px 0 0; }
+
+    /* offer */
+    .offer { background: linear-gradient(170deg, var(--navy), var(--navy-2)); color: #fff; }
+    .offer-box { background: #fff; color: var(--ink); border-radius: 22px; box-shadow: 0 30px 70px rgba(0,0,0,.35); display: grid; grid-template-columns: .8fr 1.2fr; overflow: hidden; max-width: 940px; margin: 40px auto 0; }
+    .offer-visual { background: var(--sand); padding: 40px 30px; display: grid; place-items: center; }
+    .offer-visual img { width: 220px; border-radius: 6px; box-shadow: 0 20px 40px rgba(0,0,0,.3); transform: rotate(-2deg); }
+    .offer-body { padding: 40px; }
+    .includes { list-style: none; padding: 0; margin: 0 0 24px; }
+    .includes li { padding: 9px 0 9px 32px; border-bottom: 1px solid var(--line); position: relative; }
+    .includes li::before { content: ""; position: absolute; left: 4px; top: 13px; width: 16px; height: 16px; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231E7F5C' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 12.5l5 5L20 6.5'/%3E%3C/svg%3E") no-repeat center / contain; }
+    .price-row { display: flex; align-items: baseline; gap: 12px; margin-bottom: 4px; }
+    .price { font-family: "DM Serif Display", serif; font-size: 3.4rem; line-height: 1; color: var(--navy); }
+    .price-sub { color: var(--muted); font-size: .95rem; margin-bottom: 22px; }
+
+    /* guarantee */
+    .guarantee { display: grid; grid-template-columns: 140px 1fr; gap: 34px; align-items: center; background: var(--sand); border-radius: 22px; padding: 40px; }
+    .seal { width: 140px; height: 140px; border-radius: 50%; background: var(--navy); color: #fff; display: grid; place-items: center; text-align: center; border: 6px solid var(--gold); }
+    .seal b { display: block; font-family: "DM Serif Display", serif; font-size: 2.6rem; font-weight: 400; line-height: 1; color: var(--gold-2); }
+    .seal span { font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; font-weight: 700; }
+
+    /* faq */
+    .faq details { border-bottom: 1px solid var(--line); padding: 4px 0; }
+    .faq summary { cursor: pointer; list-style: none; padding: 18px 40px 18px 0; font-weight: 700; position: relative; font-size: 1.05rem; }
+    .faq summary::-webkit-details-marker { display: none; }
+    .faq summary::after { content: "+"; position: absolute; right: 6px; top: 12px; font-size: 1.6rem; color: var(--gold); font-weight: 400; }
+    .faq details[open] summary::after { content: "–"; }
+    .faq details p { color: var(--muted); padding-right: 30px; }
+
+    /* final */
+    .final { background: linear-gradient(170deg, var(--navy), var(--navy-2)); color: #fff; text-align: center; }
+    .final p { color: #D7DDE6; font-size: 1.15rem; }
+    .final .cta-note { justify-content: center; }
+
+    footer { background: #0A1420; color: #9AA4B2; font-size: .85rem; padding: 40px 0 110px; }
+    footer a { color: #C9D1DD; }
+    footer .links { display: flex; gap: 18px; flex-wrap: wrap; margin-bottom: 16px; }
+
+    /* sticky mobile CTA */
+    .sticky-cta { position: fixed; left: 0; right: 0; bottom: 0; z-index: 60; background: #fff; border-top: 1px solid var(--line); padding: 10px 16px calc(10px + env(safe-area-inset-bottom)); display: none; align-items: center; gap: 14px; box-shadow: 0 -10px 30px rgba(0,0,0,.12); transform: translateY(110%); transition: transform .25s ease; }
+    .sticky-cta.show { transform: none; }
+    .sticky-cta .t { font-size: .85rem; line-height: 1.3; }
+    .sticky-cta .t b { display: block; font-size: 1rem; color: var(--navy); }
+    .sticky-cta .btn { flex: 1; padding: 14px 18px; }
+
+    @media (max-width: 980px) {
+      .hero-grid, .calc, .offer-box { grid-template-columns: 1fr; }
+      .stack { height: 400px; max-width: 420px; margin: 0 auto; width: 100%; }
+      .win-list { grid-template-columns: repeat(2, 1fr); }
+      .win-list .win:last-child { grid-column: span 2; }
+      .grid-3, .pages { grid-template-columns: 1fr 1fr; }
+      .addons { grid-template-columns: 1fr; }
+      .calc { padding: 32px 24px; gap: 10px; }
+    }
+    @media (max-width: 640px) {
+      body { font-size: 16px; }
+      section { padding: 60px 0; }
+      .hero { padding: 40px 0 60px; }
+      .stack { height: 330px; }
+      .stack .main { width: 210px; }
+      .stack .b1 { width: 110px; }
+      .stack .b2 { width: 135px; }
+      .questions, .benefits, .fit, .grid-3 { grid-template-columns: 1fr; }
+      .pages { grid-template-columns: 1fr; max-width: 360px; margin-left: auto; margin-right: auto; }
+      .guarantee { grid-template-columns: 1fr; text-align: center; padding: 30px 22px; }
+      .seal { margin: 0 auto; }
+      .offer-body { padding: 28px 22px; }
+      .addon { grid-template-columns: 80px 1fr; padding: 18px; }
+      .sticky-cta { display: flex; }
+      .topbar .btn-sm { display: none; }
+      .btn { width: 100%; }
+    }
+    @media (prefers-reduced-motion: reduce) { * { transition: none !important; scroll-behavior: auto !important; } }
+  </style>
+</head>
+<body>
+
+<!--
+  =====================================================================
+  CHECKOUT LINKS: every buy button points to [LINK_CHECKOUT_PRINCIPAL].
+  Replace that text with your Hotmart checkout link (use "find and replace").
+  Prices shown on this page: main product US$19, Pocket Cards US$7, Food Map US$9.
+  =====================================================================
+-->
+
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="#top">Dubai <b>Layover</b> Playbook</a>
+    <a class="btn btn-sm" href="[LINK_CHECKOUT_PRINCIPAL]">Get it for US$19</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero on-dark">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge">Updated December 2026 · Layovers of 6 to 96 hours</span>
+        <h1>Your Dubai layover can be <em>the best part</em> of your trip.</h1>
+        <p class="lead">A step-by-step playbook for travellers passing through Dubai. Find out in 5 minutes if you can leave the airport, get a ready-made plan for the hours you have, and know exactly when to head back so your connection is never at risk.</p>
+        <a class="btn" href="[LINK_CHECKOUT_PRINCIPAL]">Get the Playbook for US$19 <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <div class="cta-note"><span>Instant PDF download</span><span>Works offline on your phone</span><span>7-day money-back guarantee</span></div>
+        <div class="chips" aria-label="Highlights">
+          <span class="chip">Visa check for every passport type</span>
+          <span class="chip">Metro, taxi &amp; costs</span>
+          <span class="chip">The Minus-Six Rule</span>
+          <span class="chip">Hour-by-hour plans</span>
+        </div>
+      </div>
+      <div class="stack" aria-hidden="true">
+        <img class="main" src="assets/cover-playbook.jpg" alt="">
+        <img class="b1" src="assets/cover-pocket-cards.jpg" alt="">
+        <img class="b2" src="assets/cover-food-map.jpg" alt="">
+      </div>
+    </div>
+  </section>
+
+  <!-- PROBLEM -->
+  <section class="problem">
+    <div class="narrow">
+      <span class="eyebrow">Sound familiar?</span>
+      <h2>You land in Dubai with 10 hours before your next flight. Now what?</h2>
+      <p>You open your phone at the gate and the questions start piling up:</p>
+      <div class="questions">
+        <div class="q">Do I need a visa to leave the airport?</div>
+        <div class="q">Is 8 or 10 hours really enough time?</div>
+        <div class="q">Metro or taxi? How much does it cost?</div>
+        <div class="q">What can I see without rushing?</div>
+        <div class="q">What should I wear? What's not allowed?</div>
+        <div class="q">What if I get stuck and miss my flight?</div>
+      </div>
+      <p>Twenty open tabs later, the blog posts disagree, half of them are out of date, and none of them tell you when to <em>leave</em>. So most people stay in a terminal chair, even though one of the world's most spectacular cities is 25 minutes away by metro.</p>
+      <p class="punch">The Dubai Layover Playbook answers every one of those questions in one place, in the order you need them, and gives you a plan you can follow with confidence.</p>
+    </div>
+  </section>
+
+  <!-- CALCULATOR -->
+  <section>
+    <div class="wrap">
+      <div class="calc on-dark" id="calculator">
+        <div>
+          <span class="eyebrow">Try it now · free</span>
+          <h2>How much of Dubai can you see on your layover?</h2>
+          <p>The Playbook is built around one simple rule: <strong style="color:#fff">time in the city = layover − 6 hours</strong>. Move the slider to see what it means for your stop.</p>
+          <div class="field">
+            <label for="hours">My layover is</label>
+            <div class="range-row">
+              <input type="range" id="hours" min="3" max="96" step="1" value="10" aria-describedby="hoursOut">
+              <output id="hoursOut" class="hours-out" for="hours">10 h</output>
+            </div>
+          </div>
+          <div class="field">
+            <label id="destLabel">I want to see</label>
+            <div class="seg" role="radiogroup" aria-labelledby="destLabel">
+              <input type="radio" name="dest" id="d1" value="6" checked><label for="d1">Old Dubai &amp; Downtown</label>
+              <input type="radio" name="dest" id="d2" value="7"><label for="d2">Marina, beaches &amp; the Palm</label>
+            </div>
+          </div>
+        </div>
+        <div class="result" aria-live="polite">
+          <div class="muted" id="resLabel">Approximate time in the city</div>
+          <div class="big" id="resTime">4 h</div>
+          <div class="plan" id="resPlan">Plan A: Quick Hit</div>
+          <p id="resText">Enough for one area: the souks, the abra boat and old Dubai by day, or Dubai Mall and the fountain shows at night.</p>
+          <div class="math" id="resMath">10 h layover − 1 h 15 min to get out − 45 min in − 45 min back − 3 h back at the airport before departure.</div>
+        </div>
+      </div>
+      <p class="center muted" style="margin-top:18px;font-size:.9rem">The Playbook shows you how to turn this into your exact leave-by time, with worked examples.</p>
+    </div>
+  </section>
+
+  <!-- WHAT'S INSIDE -->
+  <section style="padding-top:20px">
+    <div class="wrap">
+      <div class="center narrow">
+        <span class="eyebrow">What's inside</span>
+        <h2>Everything you need between landing and boarding</h2>
+        <p class="muted">32 pages, written for a phone screen. Read it on the plane, then use it as your guide on the ground.</p>
+      </div>
+      <div class="grid-3" style="margin-top:40px">
+        <div class="card"><div class="num">1</div><h3>Can you leave the airport?</h3><p>Four quick checks: passport and visa (with the three situations explained), time, bags and terminal. Plus what to do if the answer is "stay inside".</p></div>
+        <div class="card"><div class="num">2</div><h3>The Minus-Six Rule</h3><p>How much time you really have, your personal leave-by time, and seven rules that protect your connection.</p></div>
+        <div class="card"><div class="num">3</div><h3>Airport to city</h3><p>Metro hours (and the Sunday trap), Nol cards and QR tickets, real taxi fares, SIM and eSIM, money and cards.</p></div>
+        <div class="card"><div class="num">4</div><h3>Plans for every window</h3><p>Hour-by-hour plans from a 2-hour quick hit to a 4-day stopover, plus versions for night and early-morning arrivals.</p></div>
+        <div class="card"><div class="num">5</div><h3>Neighbourhood cheat sheets</h3><p>Burj Khalifa, the Fountain, the souks, Dubai Frame, the Marina, the Palm, beaches and the desert: prices, hours and tips.</p></div>
+        <div class="card"><div class="num">6</div><h3>Rules, budget &amp; safety</h3><p>Dress, photos, alcohol, medicines, Ramadan, heat, sample budgets, common traps, emergency numbers and printable checklists.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WINDOWS -->
+  <section class="windows">
+    <div class="wrap">
+      <div class="center narrow">
+        <span class="eyebrow">Ready-made plans</span>
+        <h2>Whatever your layover, there's a plan for it</h2>
+      </div>
+      <div class="win-list">
+        <div class="win"><div class="len">7–10 hours</div><div class="name">Quick Hit</div><p>One area, done well: old Dubai's souks and abra boats, or Downtown at sunset.</p></div>
+        <div class="win"><div class="len">11–16 hours</div><div class="name">Old &amp; New Dubai</div><p>The classic day: souks in the morning, Burj Khalifa and the fountain in the evening.</p></div>
+        <div class="win"><div class="len">17–30 hours</div><div class="name">24-Hour Stopover</div><p>Where to sleep for one night, plus a desert safari, beach sunrise or dinner cruise.</p></div>
+        <div class="win"><div class="len">31–60 hours</div><div class="name">48-Hour Stopover</div><p>Two full days: city, beaches, the Palm, the Marina and the desert.</p></div>
+        <div class="win"><div class="len">61–96 hours</div><div class="name">72–96 Hours</div><p>Add Abu Dhabi, Sharjah, Hatta or a sunrise balloon flight.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LOOK INSIDE -->
+  <section>
+    <div class="wrap">
+      <div class="center narrow">
+        <span class="eyebrow">Look inside</span>
+        <h2>Clear, practical and easy to follow</h2>
+        <p class="muted">Real pages from the Playbook. No fluff, no filler: tables, times, prices and plans.</p>
+      </div>
+      <div class="pages">
+        <figure><img src="assets/preview-minus-six.jpg" alt="Page from the Playbook explaining the Minus-Six Rule with a table of steps" loading="lazy" width="758" height="1075"><figcaption>The Minus-Six Rule: your real time in the city</figcaption></figure>
+        <figure><img src="assets/preview-plan.jpg" alt="Page from the Playbook with an hour-by-hour plan for a day in Old and New Dubai" loading="lazy" width="758" height="1075"><figcaption>Hour-by-hour plans with leave-by times</figcaption></figure>
+        <figure><img src="assets/preview-metro.jpg" alt="Page from the Playbook with metro fares, rules and key stations" loading="lazy" width="758" height="1075"><figcaption>Metro, fares and key stations</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- BENEFITS -->
+  <section style="background:var(--sand)">
+    <div class="wrap">
+      <div class="center narrow">
+        <span class="eyebrow">Why this guide</span>
+        <h2>Made for layovers, not for two-week holidays</h2>
+      </div>
+      <div class="benefits">
+        <div class="benefit"><div class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><div><h3>Built around your clock</h3><p>Every plan starts from your flight times and works back. You always know when to leave.</p></div></div>
+        <div class="benefit"><div class="ico"><svg viewBox="0 0 24 24"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z"/><path d="M9 12l2 2 4-4"/></svg></div><div><h3>Honest about the risks</h3><p>It tells you when <em>not</em> to leave the airport, and which "quick" trips are too long for a layover.</p></div></div>
+        <div class="benefit"><div class="ico"><svg viewBox="0 0 24 24"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg></div><div><h3>Works offline on your phone</h3><p>A PDF designed for small screens. No app, no account, no Wi-Fi needed once it's downloaded.</p></div></div>
+        <div class="benefit"><div class="ico"><svg viewBox="0 0 24 24"><path d="M4 4h16v16H4z"/><path d="M8 9h8M8 13h8M8 17h5"/></svg></div><div><h3>Checked in December 2026</h3><p>Current metro hours, fares, ticket prices and rules, with the official sources to check before you fly.</p></div></div>
+        <div class="benefit"><div class="ico"><svg viewBox="0 0 24 24"><path d="M3 12h18M12 3a15 15 0 010 18M12 3a15 15 0 000 18"/><circle cx="12" cy="12" r="9"/></svg></div><div><h3>For every passport</h3><p>Explains the three visa situations clearly, so you know which one applies to you before you land.</p></div></div>
+        <div class="benefit"><div class="ico"><svg viewBox="0 0 24 24"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/></svg></div><div><h3>Real costs, any budget</h3><p>From a AED 70 day of souks and shawarma to sunset at the top of Burj Khalifa, with sample budgets.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FIT -->
+  <section>
+    <div class="narrow">
+      <div class="center">
+        <span class="eyebrow">Is it for you?</span>
+        <h2>Who the Playbook is for</h2>
+      </div>
+      <div class="fit">
+        <div class="card yes">
+          <h3>Perfect if you…</h3>
+          <ul>
+            <li>have a layover or stopover in Dubai of 6 hours to 4 days</li>
+            <li>are flying Emirates, flydubai or any airline through DXB or DWC</li>
+            <li>want to see the city without stressing about your next flight</li>
+            <li>are visiting Dubai for the first time</li>
+            <li>prefer a clear plan to hours of research</li>
+          </ul>
+        </div>
+        <div class="card no">
+          <h3>Not for you if you…</h3>
+          <ul>
+            <li>are planning a long holiday in Dubai (you'll want a full travel guide)</li>
+            <li>live in the UAE</li>
+            <li>are looking for a luxury hotel and restaurant directory</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS: add real reviews from real buyers here once you have them.
+  <section style="background:var(--sand)">
+    <div class="wrap">
+      <div class="center narrow"><span class="eyebrow">What travellers say</span><h2>…</h2></div>
+      <div class="grid-3">
+        <div class="card"><p>"…"</p><h3>Name, country</h3></div>
+      </div>
+    </div>
+  </section>
+  -->
+
+  <!-- ADD-ONS -->
+  <section style="background:var(--sand)">
+    <div class="wrap">
+      <div class="center narrow">
+        <span class="eyebrow">Optional extras at checkout</span>
+        <h2>Make the most of every hour</h2>
+        <p class="muted">You can add these when you check out. They're optional: the Playbook works perfectly on its own.</p>
+      </div>
+      <div class="addons">
+        <div class="addon">
+          <img src="assets/cover-pocket-cards.jpg" alt="Cover of Dubai Pocket Cards" loading="lazy">
+          <div><h3>Dubai Pocket Cards <span class="addon-price">· US$7</span></h3><p>Phone-size cheat sheets to screenshot: your Leave-By Card, place names in Arabic to show taxi drivers, essential Arabic phrases, metro, money, heat and emergency cards.</p></div>
+        </div>
+        <div class="addon">
+          <img src="assets/cover-food-map.jpg" alt="Cover of Dubai Food Map for Layovers" loading="lazy">
+          <div><h3>Dubai Food Map <span class="addon-price">· US$9</span></h3><p>20 dishes to try, the best-known places to eat them near the metro, food budgets, eating by time of day, allergy phrases in Arabic and edible souvenirs.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- OFFER -->
+  <section class="offer on-dark" id="offer">
+    <div class="wrap">
+      <div class="center narrow">
+        <span class="eyebrow">Get instant access</span>
+        <h2 style="color:#fff">Your plan for Dubai, ready before you land</h2>
+      </div>
+      <div class="offer-box">
+        <div class="offer-visual"><img src="assets/cover-playbook.jpg" alt="Cover of the Dubai Layover Playbook" loading="lazy"></div>
+        <div class="offer-body">
+          <h3 style="font-size:1.4rem">Dubai Layover Playbook</h3>
+          <ul class="includes">
+            <li>32-page PDF playbook, December 2026 edition</li>
+            <li>Visa, bags and terminal checks for every traveller</li>
+            <li>The Minus-Six Rule and your leave-by time</li>
+            <li>Hour-by-hour plans from 6 to 96 hours</li>
+            <li>Transport, neighbourhoods, budgets and local rules</li>
+            <li>Printable checklists and Leave-By Card</li>
+            <li>Free updates: every new edition at no extra cost</li>
+          </ul>
+          <div class="price-row"><span class="price">US$19</span></div>
+          <p class="price-sub">One payment. About the price of a meal at the airport.</p>
+          <a class="btn btn-block" href="[LINK_CHECKOUT_PRINCIPAL]">Yes, I want the Playbook <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <div class="cta-note"><span>Secure checkout by Hotmart</span><span>Instant access by email</span><span>7-day guarantee</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GUARANTEE -->
+  <section>
+    <div class="narrow">
+      <div class="guarantee">
+        <div class="seal"><div><b>7</b><span>day<br>guarantee</span></div></div>
+        <div>
+          <h2 style="font-size:2rem">Try it with zero risk</h2>
+          <p>Read the Playbook. If it doesn't help you plan your Dubai stop, ask for a refund within 7 days of your purchase and you'll get 100% of your money back through Hotmart. No questions asked.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq" style="padding-top:20px">
+    <div class="narrow">
+      <div class="center"><span class="eyebrow">Questions</span><h2>Frequently asked questions</h2></div>
+      <details><summary>How do I receive the Playbook?</summary><p>Right after your payment is confirmed, Hotmart sends you an email with access to download the PDF. You can open it on your phone, tablet or computer, and save it for offline reading.</p></details>
+      <details><summary>Will it tell me whether I need a visa?</summary><p>It explains the three visa situations travellers face in Dubai (no visa needed, visa on arrival with conditions, and a transit visa arranged before you fly) and shows you exactly where to confirm the rule for your passport on official websites in about two minutes. Visa rules depend on your nationality and can change, so always confirm with your airline before you travel.</p></details>
+      <details><summary>My layover is less than 6 hours. Is it still useful?</summary><p>With less than about 7 hours it's usually not worth leaving the airport, and the Playbook says so. It includes a section on making the most of a short stop inside DXB. If you have a longer stop on your return trip, the plans cover that too.</p></details>
+      <details><summary>Does it cover Al Maktoum airport (DWC)?</summary><p>Yes. The guide focuses on Dubai International (DXB), where most flights land, and explains how to adjust the timings if you land at Dubai World Central / Al Maktoum (DWC).</p></details>
+      <details><summary>Is the information up to date?</summary><p>This edition was checked in December 2026: metro hours, fares, ticket prices, rules and new transport such as the Etihad Rail train to Abu Dhabi. Where things change often, the guide tells you where to check. When a new edition comes out, you get it at no extra cost.</p></details>
+      <details><summary>I'm travelling with children. Does it work for families?</summary><p>Yes. The plans are easy to shorten, and the guide covers the metro's Women &amp; Children section, heat precautions, family-friendly options and how to budget for a group (when a taxi becomes cheaper than the metro).</p></details>
+      <details><summary>Is this an official guide?</summary><p>No. It's an independent guide and isn't affiliated with Emirates, flydubai, Dubai Airports, the RTA or any government body. That's what lets it tell you plainly what's worth your time and what isn't.</p></details>
+      <details><summary>What if I don't like it?</summary><p>You're covered by a 7-day guarantee. Ask for a refund through Hotmart within 7 days of purchase and you'll get your money back in full.</p></details>
+    </div>
+  </section>
+
+  <!-- FINAL CTA -->
+  <section class="final on-dark">
+    <div class="narrow">
+      <h2 style="color:#fff">Don't spend your Dubai layover in a terminal chair</h2>
+      <p>Get the plan, set your leave-by time, and go see the city.</p>
+      <a class="btn" href="[LINK_CHECKOUT_PRINCIPAL]">Get the Playbook for US$19 <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <div class="cta-note"><span>Instant PDF download</span><span>Works offline</span><span>7-day money-back guarantee</span></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="links">
+      <a href="[LINK_TERMOS_DE_USO]">Terms of use</a>
+      <a href="[LINK_POLITICA_DE_PRIVACIDADE]">Privacy policy</a>
+      <a href="mailto:[EMAIL_SUPORTE]">Support: [EMAIL_SUPORTE]</a>
+    </div>
+    <p>Dubai Layover Playbook is an independent digital guide. It is not affiliated with, endorsed by or sponsored by Emirates, flydubai, Dubai Airports, the Roads and Transport Authority (RTA), Etihad Rail or any government entity. All trademarks belong to their owners.</p>
+    <p>Information was checked in December 2026 and is provided for planning purposes. Visa rules, prices, timetables and opening hours can change without notice. Always confirm entry requirements with your airline and official sources before travelling. Results depend on your own flights, timing and choices.</p>
+    <p>Payments are processed securely by Hotmart. © 2026 Dubai Layover Playbook. All rights reserved.</p>
+  </div>
+</footer>
+
+<div class="sticky-cta" id="stickyCta" aria-hidden="true">
+  <div class="t"><b>US$19</b>Instant PDF</div>
+  <a class="btn" href="[LINK_CHECKOUT_PRINCIPAL]" tabindex="-1">Get the Playbook <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+</div>
+
+<script>
+  // ---------- layover calculator (Minus-Six Rule) ----------
+  (function () {
+    var hours = document.getElementById('hours');
+    var out = document.getElementById('hoursOut');
+    var resLabel = document.getElementById('resLabel');
+    var resTime = document.getElementById('resTime');
+    var resPlan = document.getElementById('resPlan');
+    var resText = document.getElementById('resText');
+    var resMath = document.getElementById('resMath');
+
+    function fmt(h) {
+      var whole = Math.floor(h), mins = Math.round((h - whole) * 60);
+      return mins ? whole + ' h ' + mins + ' min' : whole + ' h';
+    }
+
+    function update() {
+      var h = parseInt(hours.value, 10);
+      var overhead = parseInt(document.querySelector('input[name=dest]:checked').value, 10);
+      var city = h - overhead;
+      out.textContent = h + ' h';
+      var travel = overhead === 6 ? '45 min' : '1 h 15 min';
+      resMath.textContent = h + ' h layover − 1 h 15 min to get out − ' + travel + ' in − ' + travel +
+        ' back − 3 h back at the airport before departure.';
+
+      var plan, text;
+      if (h < 7) {
+        plan = 'Stay airside';
+        text = 'Not enough time to leave safely. The Playbook shows you how to make the most of a short stop inside DXB: rest, food, showers and shopping.';
+      } else if (h <= 10) {
+        plan = 'Plan A: Quick Hit';
+        text = 'Enough for one area done well: the souks, the abra boat and old Dubai by day, or Dubai Mall and the fountain shows in the evening.';
+      } else if (h <= 16) {
+        plan = 'Plan B: Old & New Dubai';
+        text = 'The classic Dubai day: spice and gold souks in the morning, Burj Khalifa and the fountain shows in the evening.';
+      } else if (h <= 30) {
+        plan = 'Plan C: 24-Hour Stopover';
+        text = 'Time for a night in a hotel plus one big experience: a desert safari, a beach sunrise or a dinner cruise.';
+      } else if (h <= 60) {
+        plan = 'Plan D: 48-Hour Stopover';
+        text = 'Two full days: old and new Dubai, then beaches, the Palm, the Marina and the desert.';
+      } else {
+        plan = 'Plan E: 72–96-Hour Stopover';
+        text = 'All of Dubai, plus a day trip to Abu Dhabi, Sharjah or the Hatta mountains.';
+      }
+
+      if (city < 1) {
+        resLabel.textContent = 'Approximate time in the city';
+        resTime.textContent = 'Under 1 h';
+      } else if (h > 16) {
+        resLabel.textContent = 'Approximate time in the UAE, including sleep';
+        resTime.textContent = fmt(city);
+      } else {
+        resLabel.textContent = 'Approximate time in the city';
+        resTime.textContent = fmt(city);
+      }
+      resPlan.textContent = plan;
+      resText.textContent = text;
+    }
+
+    hours.addEventListener('input', update);
+    document.querySelectorAll('input[name=dest]').forEach(function (r) { r.addEventListener('change', update); });
+    update();
+  })();
+
+  // ---------- sticky buy bar on mobile, hidden while the hero or offer is visible ----------
+  (function () {
+    var bar = document.getElementById('stickyCta');
+    if (!('IntersectionObserver' in window)) return;
+    var hidden = new Set();
+    var targets = [document.querySelector('.hero'), document.getElementById('offer'), document.querySelector('.final')];
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) { e.isIntersecting ? hidden.add(e.target) : hidden.delete(e.target); });
+      var show = hidden.size === 0;
+      bar.classList.toggle('show', show);
+      bar.setAttribute('aria-hidden', show ? 'false' : 'true');
+      bar.querySelector('a').tabIndex = show ? 0 : -1;
+    }, { threshold: 0.05 });
+    targets.forEach(function (t) { if (t) io.observe(t); });
+  })();
+</script>
+</body>
+</html>
